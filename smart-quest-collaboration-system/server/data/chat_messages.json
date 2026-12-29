@@ -1,0 +1,76 @@
+[
+  {
+    "_id": "chat-1",
+    "projectId": "proj-1",
+    "userId": "user-gm-1",
+    "userName": "Arthur Vance",
+    "userRole": "Guild Master",
+    "userClass": "Grand Paladin",
+    "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "text": "Welcome champions to the Project Excalibur sprint! Please inspect the Available quests and review acceptance criteria.",
+    "timestamp": "2026-10-22T10:13:02.171Z"
+  },
+  {
+    "_id": "chat-2",
+    "projectId": "proj-1",
+    "userId": "user-adv-1",
+    "userName": "Elena Rostova",
+    "userRole": "Adventurer",
+    "userClass": "Shadow Rogue (Full-Stack Dev)",
+    "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    "text": "Claimed Quest #101. Working on the atomic conditional findOneAndUpdate query to eradicate race condition gaps.",
+    "timestamp": "2026-10-22T11:13:02.173Z"
+  },
+  {
+    "_id": "chat-3",
+    "projectId": "proj-1",
+    "userId": "user-adv-2",
+    "userName": "Gareth Thorne",
+    "userRole": "Adventurer",
+    "userClass": "Iron Knight (Backend Engineer)",
+    "userAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "text": "Benchmark test completed on my end! Persistent WebSockets are delivering updates in 6ms vs 2500ms polling.",
+    "timestamp": "2026-10-22T13:13:02.173Z"
+  },
+  {
+    "_id": "chat-4",
+    "projectId": "proj-1",
+    "userId": "user-gm-1",
+    "userName": "Arthur Vance",
+    "userRole": "Guild Master",
+    "userClass": "Grand Paladin",
+    "userAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "text": "Superb work. Remember the tactical sprint review is live in the War Room!",
+    "timestamp": "2026-10-22T13:43:02.173Z"
+  },
+  {
+    "_id": "chat-343e16e7",
+    "projectId": "proj-1",
+    "userId": "user-702e39ca",
+    "userName": "Gangadhar",
+    "userRole": "Guild Master",
+    "userClass": "Grand Paladin",
+    "userAvatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gangadhar",
+    "text": "hello",
+    "questId": null,
+    "timestamp": "2026-10-22T14:21:33.185Z",
+    "version": 1,
+    "createdAt": "2026-10-22T14:21:33.185Z",
+    "updatedAt": "2026-10-22T14:21:33.185Z"
+  },
+  {
+    "_id": "chat-4b97c0bc",
+    "projectId": "proj-1",
+    "userId": "user-702e39ca",
+    "userName": "Gangadhar",
+    "userRole": "Guild Master",
+    "userClass": "Grand Paladin",
+    "userAvatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gangadhar",
+    "text": "how's everything going",
+    "questId": null,
+    "timestamp": "2026-10-29T18:18:57.909Z",
+    "version": 1,
+    "createdAt": "2026-10-29T18:18:57.911Z",
+    "updatedAt": "2026-10-29T18:18:57.911Z"
+  }
+]

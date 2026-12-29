@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "proj-1",
+    "name": "Project Excalibur: Zero-Latency Core",
+    "description": "Next-generation real-time collaboration engine replacing ticket fatigue with RPG mechanics.",
+    "guildMasterId": "user-gm-1",
+    "guildMasterName": "Arthur Vance",
+    "members": [
+      "user-gm-1",
+      "user-adv-1",
+      "user-adv-2",
+      "user-adv-3"
+    ],
+    "createdAt": "2026-10-19T09:35:13.564Z"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "xp-1",
+    "userId": "user-adv-1",
+    "questId": "quest-100",
+    "amount": 120,
+    "reason": "Quest Completion: Setup Socket.IO Project Rooms & JWT Handshake",
+    "timestamp": "2026-10-19T03:35:13.573Z"
+  },
+  {
+    "_id": "xp-5b723a24",
+    "userId": "user-adv-2",
+    "questId": "quest-102",
+    "questTitle": "Benchmark WebSocket Delivery vs HTTP Polling Latency",
+    "amount": 250,
+    "reason": "Completed Quest: Benchmark WebSocket Delivery vs HTTP Polling Latency",
+    "timestamp": "2026-10-21T19:33:55.615Z",
+    "version": 1,
+    "createdAt": "2026-10-21T19:33:55.615Z",
+    "updatedAt": "2026-10-21T19:33:55.615Z"
+  },
+  {
+    "_id": "xp-b58f6040",
+    "userId": "user-adv-1",
+    "questId": "quest-c23c5e63",
+    "questTitle": "Optimize Redis Token Bucket Rate Limiter",
+    "amount": 250,
+    "reason": "Completed Quest: Optimize Redis Token Bucket Rate Limiter",
+    "timestamp": "2026-11-11T15:58:26.453Z",
+    "version": 1,
+    "createdAt": "2026-11-11T15:58:26.453Z",
+    "updatedAt": "2026-11-11T15:58:26.453Z"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "_id": "user-gm-1",
+    "name": "Arthur Vance",
+    "email": "guildmaster@smartquest.io",
+    "password": "$2a$10$EbUp.4Xb.FddYyDs6W3TgugCJcM97NWrhRrTPXeKDmNRpgrhYSoOy",
+    "role": "Guild Master",
+    "rpgClass": "Grand Paladin",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+    "level": 10,
+    "xp": 4500,
+    "title": "High Guild Sovereign",
+    "badges": [
+      "Master Strategist",
+      "Founding Architect",
+      "Shield of Valour"
+    ],
+    "completedQuestsCount": 38,
+    "createdAt": "2026-10-19T09:35:13.511Z"
+  },
+  {
+    "_id": "user-adv-1",
+    "name": "Elena Rostova",
+    "email": "elena@smartquest.io",
+    "password": "$2a$10$EbUp.4Xb.FddYyDs6W3TguKG0VZI.xh.MKMHQxWwlwO5Ai7G1hG2O",
+    "role": "Adventurer",
+    "rpgClass": "Shadow Rogue (Full-Stack Dev)",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+    "level": 3,
+    "xp": 670,
+    "title": "Adept Knight",
+    "badges": [
+      "First Blood",
+      "Bug Slayer",
+      "Concurrency Hero"
+    ],
+    "completedQuestsCount": 5,
+    "createdAt": "2026-10-19T09:35:13.562Z",
+    "version": 2,
+    "updatedAt": "2026-11-11T15:58:26.454Z"
+  },
+  {
+    "_id": "user-adv-2",
+    "name": "Gareth Thorne",
+    "email": "gareth@smartquest.io",
+    "password": "$2a$10$EbUp.4Xb.FddYyDs6W3TguKG0VZI.xh.MKMHQxWwlwO5Ai7G1hG2O",
+    "role": "Adventurer",
+    "rpgClass": "Iron Knight (Backend Engineer)",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+    "level": 3,
+    "xp": 480,
+    "title": "Adept Knight",
+    "badges": [
+      "Sprint Speedster",
+      "First Blood",
+      "Bug Slayer",
+      "⚔️ Iron Blade"
+    ],
+    "completedQuestsCount": 3,
+    "createdAt": "2026-10-19T09:35:13.562Z",
+    "version": 2,
+    "updatedAt": "2026-10-21T19:33:55.616Z"
+  },
+  {
+    "_id": "user-adv-3",
+    "name": "Lyra Starling",
+    "email": "lyra@smartquest.io",
+    "password": "$2a$10$EbUp.4Xb.FddYyDs6W3TguKG0VZI.xh.MKMHQxWwlwO5Ai7G1hG2O",
+    "role": "Adventurer",
+    "rpgClass": "Arcane Mage (Frontend UI/UX)",
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&auto=format&fit=crop&q=80",
+    "level": 1,
+    "xp": 80,
+    "title": "Novice Adventurer",
+    "badges": [
+      "UI Wizard"
+    ],
+    "completedQuestsCount": 1,
+    "createdAt": "2026-10-19T09:35:13.562Z"
+  },
+  {
+    "_id": "user-702e39ca",
+    "name": "Gangadhar",
+    "email": "gangadharacharya05@gmail.com",
+    "password": "$2a$10$qnc7xyvsQq4bwdgp/pm8A.Mh1W07C9WZgSUGNY/5jc/DIHiw11.MC",
+    "role": "Guild Master",
+    "rpgClass": "Grand Paladin",
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gangadhar",
+    "level": 1,
+    "xp": 0,
+    "title": "Novice Adventurer",
+    "badges": [
+      "First Step"
+    ],
+    "completedQuestsCount": 0,
+    "createdAt": "2026-10-21T19:32:24.185Z",
+    "version": 1,
+    "updatedAt": "2026-10-21T19:32:24.185Z"
+  },
+  {
+    "_id": "user-edb7ae8a",
+    "name": "Chiru",
+    "email": "chiru14328@gmail.com",
+    "password": "$2a$10$ThzS71t263vWdlMndrhHGe7WPg4ZswzAmQFzxzR2UjvMjV2P.ms1a",
+    "role": "Adventurer",
+    "rpgClass": "Shadow Rogue (Full-Stack Developer)",
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Chiru",
+    "level": 1,
+    "xp": 0,
+    "title": "Novice Adventurer",
+    "badges": [
+      "First Step"
+    ],
+    "completedQuestsCount": 0,
+    "createdAt": "2026-10-23T05:15:03.179Z",
+    "version": 1,
+    "updatedAt": "2026-10-23T05:15:03.180Z"
+  },
+  {
+    "_id": "user-4b35831f",
+    "name": "Hacker Adventurer",
+    "email": "hacker@test.com",
+    "password": "$2a$10$oavlfwx4UaYNJLzoroIeO.DGJnpUPXXvCmUYOq1MstL2FOdPrUZ0C",
+    "role": "Adventurer",
+    "rpgClass": "Novice Adventurer (Full-Stack)",
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hacker%20Adventurer",
+    "level": 1,
+    "xp": 0,
+    "title": "Novice Adventurer",
+    "badges": [
+      "First Step"
+    ],
+    "completedQuestsCount": 0,
+    "createdAt": "2026-10-27T10:57:56.553Z",
+    "version": 1,
+    "updatedAt": "2026-10-27T10:57:56.554Z"
+  },
+  {
+    "_id": "user-2d76345f",
+    "name": "Gangadhar M",
+    "email": "gangadharm55blue@gmail.com",
+    "password": "$2a$10$VNiCwQrc3p6tK4aiWymVke0Y6195LPPMB4YkOhwfHOt4MNhrwprI6",
+    "role": "Adventurer",
+    "rpgClass": "Shadow Rogue (Full-Stack Developer)",
+    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
+    "level": 1,
+    "xp": 0,
+    "title": "Novice Adventurer",
+    "badges": [
+      "First Step"
+    ],
+    "completedQuestsCount": 0,
+    "createdAt": "2026-12-29T10:01:34.854Z",
+    "version": 2,
+    "updatedAt": "2026-12-29T10:03:15.064Z"
+  }
+]
